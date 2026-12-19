@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#000000</color>
+    <color name="salt">#FFFFFF</color>
+    <color name="bg">#F4F5F7</color>
+    <color name="pepper">#1F2328</color>
+    <color name="present_green">#1FAA59</color>
+    <color name="absent_red">#E5484D</color>
+</resources>
